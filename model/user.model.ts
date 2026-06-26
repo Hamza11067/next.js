@@ -2,8 +2,8 @@ import mongoose from "mongoose";
 
 interface schemaType {
   _id?: mongoose.Types.ObjectId;
-  name?: string;
-  image?: string;
+  name: string;
+  image: string;
   email: string;
   password: string;
   createdAt?: Date;
